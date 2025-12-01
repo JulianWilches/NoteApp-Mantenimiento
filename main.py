@@ -37,9 +37,21 @@ if __name__ == "__main__":
         if opcion == '1':
             ver_notas() # Llamada a la nueva función de la HU 1
         elif opcion == '2':
-            print("Función de agregar nota no implementada aún.")
+            agregar_nota() # <-- Llama a la nueva función de la HU 3
         elif opcion == '3':
             print("¡Gracias por usar NoteApp! 👋")
             break
         else:
             print("Opción no válida. Intenta de nuevo.")
+
+            # HU 3: Función para agregar una nueva nota
+def agregar_nota():
+    print("\n--- AGREGAR NOTA ---")
+    texto = input("Escribe tu nueva nota: ")
+    if texto:
+        # En una HU posterior se añadiría la fecha (HU 4)
+        notas.append(texto)
+        print("✅ Nota agregada exitosamente.")
+    else:
+        print("❌ La nota no puede estar vacía.")
+    print("----------------------")
